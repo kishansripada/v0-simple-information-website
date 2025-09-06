@@ -6,10 +6,18 @@ export default function HomePage() {
                <h1 className="text-4xl md:text-5xl font-semibold tracking-tight text-neutral-900 mb-3">
                   Body Spirit Mind
                </h1>
+
                <p className="text-base text-neutral-500">Body • Spirit • Mind</p>
                <p className="mt-4 text-lg md:text-xl text-neutral-700">
                   “The First Fully Integrated Healing Intervention — Coming Soon”
                </p>
+               <a
+                  className="py-2 text-neutral-500 text-sm underline mb-12"
+                  href="/_Body Spirit Mind Pitch Deck 17 slide format.pptx.pdf"
+                  download="_Body Spirit Mind Pitch Deck 17 slide format.pptx.pdf"
+               >
+                  View our pitch deck
+               </a>
             </header>
 
             <div className="space-y-12 ">

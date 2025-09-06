@@ -25,8 +25,18 @@ export default function ApproachPage() {
                </li>
             </ol>
          </section>
+         <div className="rounded-lg border border-neutral-200 overflow-hidden">
+            <Image
+               src="/flow.png"
+               alt="Flow: Body → Spirit → Mind"
+               width={1600}
+               height={900}
+               className="w-full h-auto"
+               priority
+            />
+         </div>
 
-         <section className="space-y-4">
+         <section className="space-y-4 mt-12">
             <h2 className="text-xl font-semibold text-neutral-900">The Science Behind the Synergy</h2>
             <div>
                <h3 className="text-base font-semibold text-neutral-900">Limbic System</h3>
@@ -51,32 +61,22 @@ export default function ApproachPage() {
                </p>
             </div>
          </section>
+         <div className="rounded-lg border border-neutral-200 overflow-hidden mt-12">
+            <Image
+               src="/science_behind_synergy.png"
+               alt="The Science Behind the Synergy"
+               width={1600}
+               height={900}
+               className="w-full h-auto"
+            />
+         </div>
 
          <section className="mt-12 space-y-6">
             <div className="space-y-6">
                <div className="rounded-lg border border-neutral-200 overflow-hidden">
                   <Image
-                     src="/flow.png"
-                     alt="Flow: Body → Spirit → Mind"
-                     width={1600}
-                     height={900}
-                     className="w-full h-auto"
-                     priority
-                  />
-               </div>
-               <div className="rounded-lg border border-neutral-200 overflow-hidden">
-                  <Image
                      src="/cycle.png"
                      alt="Cycle diagram: Body, Spirit, Mind"
-                     width={1600}
-                     height={900}
-                     className="w-full h-auto"
-                  />
-               </div>
-               <div className="rounded-lg border border-neutral-200 overflow-hidden">
-                  <Image
-                     src="/science_behind_synergy.png"
-                     alt="The Science Behind the Synergy"
                      width={1600}
                      height={900}
                      className="w-full h-auto"
