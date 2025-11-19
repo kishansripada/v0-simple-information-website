@@ -56,8 +56,8 @@ html {
                            </a>
                         </li>
                         <li>
-                           <a className="hover:underline" href="/testimonials">
-                              Testimonials
+                           <a className="hover:underline" href="/testimonials-brochure">
+                              Testimonials / Brochure
                            </a>
                         </li>
                         <li>
