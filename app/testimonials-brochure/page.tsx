@@ -31,6 +31,22 @@ export default function TestimonialsBrochurePage() {
                />
             </div>
 
+            <div className="mb-10">
+               <Card className="bg-neutral-50 border-neutral-200 shadow-sm">
+                  <CardContent className="pt-6">
+                     <figure className="flex flex-col gap-4">
+                        <blockquote className="text-lg italic leading-relaxed text-neutral-800">
+                           &ldquo;I cannot recommend Pam enough. I’ve had major trauma and had tried several therapists
+                           in the span of 6 years. She helps with childhood trauma, relational trauma, addiction, grief,
+                           depression, anxiety, and so much more. In a short time, I was able to get to the root to
+                           heal, feel at ease, confident, myself, and going after what I love. She is incredible.&rdquo;
+                        </blockquote>
+                        <figcaption className="self-end text-base font-semibold text-neutral-900">— Amber O</figcaption>
+                     </figure>
+                  </CardContent>
+               </Card>
+            </div>
+
             <section className="space-y-6">
                <h2 className="text-xl font-semibold tracking-tight text-neutral-900">
                   Welcome to Trusting Konnections
@@ -230,5 +246,3 @@ export default function TestimonialsBrochurePage() {
       </div>
    );
 }
-
-
