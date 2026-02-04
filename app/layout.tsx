@@ -35,11 +35,16 @@ html {
                   </a>
                   <nav className="text-sm text-neutral-700">
                      <ul className="flex items-center gap-4">
-                        <li>
-                           <a className="hover:underline" href="/about">
-                              About
-                           </a>
-                        </li>
+                     <li>
+                        <a className="hover:underline" href="/about">
+                           About
+                        </a>
+                     </li>
+                     <li>
+                        <a className="hover:underline" href="/founder">
+                           Founder
+                        </a>
+                     </li>
                         <li>
                            <a className="hover:underline" href="/approach">
                               Approach
