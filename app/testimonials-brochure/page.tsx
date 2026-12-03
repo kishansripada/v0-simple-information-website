@@ -193,18 +193,11 @@ export default function BrochurePage() {
             <section className="space-y-4">
                <h2 className="text-xl font-semibold tracking-tight text-neutral-900">Next Steps</h2>
                <p className="leading-7 text-neutral-700">
-                  We are currently accepting new referrals for upcoming cohorts.
+                  We’re accepting referrals for the cohort starting Monday, January 11, 2027. Contact us for eligibility and secure referral instructions.
                </p>
-               <p className="leading-7 text-neutral-700">Refer a client or join the next group:</p>
-               <div className="rounded-lg border border-neutral-200 bg-neutral-50 p-4">
-                  <p className="text-neutral-800">
-                     📧{" "}
-                     <a href="mailto:trustingkonnections@gmail.com" className="text-blue-600 hover:underline">
-                        trustingkonnections@gmail.com
-                     </a>
-                  </p>
-                  <p className="text-neutral-800">📞 (313) 697-7999</p>
-               </div>
+               <a href="/contact" className="inline-block rounded-lg bg-teal-800 px-4 py-3 font-semibold text-white hover:bg-teal-900">
+                  Contact us about the IOP
+               </a>
             </section>
          </main>
       </div>

@@ -1,217 +1,96 @@
+const sessionSteps = [
+   {
+      name: "Body",
+      action: "Start with movement",
+      example: "Try a gentle standing or seated movement and notice the support of the floor or chair.",
+      color: "border-orange-200 bg-orange-50",
+   },
+   {
+      name: "Spirit",
+      action: "Make space to reflect",
+      example: "Take a short guided pause. You might notice a few natural breaths or the feel of your feet on the floor.",
+      color: "border-teal-200 bg-teal-50",
+   },
+   {
+      name: "Mind",
+      action: "Put insight into practice",
+      example: "With your therapist, notice what helped you feel more grounded and choose one way to use it in daily life.",
+      color: "border-violet-200 bg-violet-50",
+   },
+];
+
 export default function HomePage() {
    return (
-      <div className="min-h-screen bg-white text-neutral-800 antialiased">
-         <main className="mx-auto max-w-3xl px-6 py-16">
-            <header className="mb-12">
-               <h1 className="text-4xl md:text-5xl font-semibold tracking-tight text-neutral-900 mb-3">
-                  Body Spirit Mind
-               </h1>
-
-               <p className="text-base text-neutral-500">Body • Spirit • Mind</p>
-               <p className="mt-4 text-lg md:text-xl text-neutral-700">
-                  “The First Fully Integrated Healing Intervention — Coming Soon”
-               </p>
-               <a
-                  className="py-2 text-neutral-500 text-sm underline mb-12"
-                  href="/_Body Spirit Mind Pitch Deck 17 slide format.pptx.pdf"
-                  download="_Body Spirit Mind Pitch Deck 17 slide format.pptx.pdf"
-               >
-                  View our pitch deck
+      <main className="mx-auto max-w-5xl px-4 pb-14 pt-10 text-neutral-800 sm:px-6 sm:pt-16">
+         <header className="max-w-3xl">
+            <p className="text-sm font-semibold tracking-widest text-teal-800">BODY • SPIRIT • MIND</p>
+            <h1 className="mt-4 text-4xl font-semibold tracking-tight text-neutral-950 sm:text-5xl">
+               Helping people feel safe enough to heal.
+            </h1>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-neutral-700">
+               We start with mindful movement, make space for reflection through meditation, then use psychotherapy
+               to work with what comes up.
+            </p>
+            <div className="mt-7 flex flex-wrap gap-3">
+               <a href="/approach#bsm-framework" className="rounded-lg bg-teal-800 px-5 py-3 font-semibold text-white hover:bg-teal-900">
+                  Explore the approach
                </a>
-            </header>
-
-            <div className="space-y-12 ">
-               <div className="pt-0">
-                  <h2 className="text-xl font-semibold tracking-tight text-neutral-900 mb-4">Founder</h2>
-                  <p className="leading-7 text-neutral-700">
-                     As a licensed psychotherapist with extensive training in trauma healing, yoga, and mind-body
-                     integration, I created Body Spirit Mind to unify evidence-based modalities under one healing roof.
-                     My passion is helping others experience sustainable transformation by treating the whole person—not
-                     just symptoms.
-                  </p>
-               </div>
-               <hr />
-               <section className="pt-12">
-                  <h2 className="text-xl font-semibold tracking-tight text-neutral-900 mb-4">Vision</h2>
-                  <p className="leading-7 text-neutral-700">
-                     Body Spirit Mind envisions a world where healing is holistic, accessible, and transformative —
-                     where individuals can reset their nervous systems, release repressed emotions, and rediscover inner
-                     balance through the synergy of body-based movement, mindful meditation, and compassionate
-                     psychotherapy.
-                  </p>
-                  <div className="mt-6 space-y-6">
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Integrated Healing</h3>
-                        <p className="mt-1 text-neutral-700">
-                           Trauma and emotional pain are addressed through embodied practices that reconnect mind and
-                           body. Each session blends yoga postures, meditative awareness, and therapeutic dialogue to
-                           unlock stored emotions and promote lasting change.
-                        </p>
-                     </div>
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Safety &amp; Empowerment</h3>
-                        <p className="mt-1 text-neutral-700">
-                           Clients experience a safe, supportive environment to process memories, regulate emotions, and
-                           build resilience — honoring each person’s pace, strengths, and vulnerabilities.
-                        </p>
-                     </div>
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Whole-Person Transformation</h3>
-                        <p className="mt-1 text-neutral-700">
-                           Beyond symptom reduction, we cultivate self-acceptance, spiritual growth, and renewed
-                           vitality with practical tools for daily life: mindfulness practices, embodied awareness, and
-                           healthier patterns of thought and relationship.
-                        </p>
-                     </div>
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Community of Healing</h3>
-                        <p className="mt-1 text-neutral-700">
-                           More than a program — a community of belonging and shared strength. Collaboration with other
-                           practitioners ensures comprehensive care.
-                        </p>
-                     </div>
-                  </div>
-               </section>
-
-               <section className="pt-12">
-                  <h2 className="text-xl font-semibold tracking-tight text-neutral-900 mb-4">Mission</h2>
-                  <p className="leading-7 text-neutral-700">
-                     To integrate evidence-based psychotherapy, mindfulness meditation, and restorative yoga in a
-                     structured sequence that maximizes mental clarity, emotional regulation, and physical well-being.
-                  </p>
-                  <div className="mt-6 space-y-6">
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Evidence-Based Foundation</h3>
-                        <p className="mt-1 text-neutral-700">
-                           Interventions are grounded in research and tailored to each participant, blending
-                           psychotherapy with mindfulness and movement to address cognitive patterns and embodied
-                           experience.
-                        </p>
-                     </div>
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Mind–Body Synergy</h3>
-                        <p className="mt-1 text-neutral-700">
-                           Yoga releases stored tension, meditation cultivates presence, and psychotherapy integrates
-                           insight — enabling safe processing of repressed emotions while restoring nervous system
-                           balance.
-                        </p>
-                     </div>
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Personalized Healing Pathways</h3>
-                        <p className="mt-1 text-neutral-700">
-                           Each participant develops a customized sequence linking therapeutic goals with specific
-                           poses, meditation techniques, and strategies — honoring individual pacing in and beyond
-                           session.
-                        </p>
-                     </div>
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Long-Term Resilience &amp; Growth</h3>
-                        <p className="mt-1 text-neutral-700">
-                           We equip lifelong skills for stress management, healthy boundaries, and self-acceptance,
-                           aiming for sustained transformation of body, mind, and spirit.
-                        </p>
-                     </div>
-                  </div>
-               </section>
-
-               <section className="pt-12">
-                  <h2 className="text-xl font-semibold tracking-tight text-neutral-900 mb-6">Meet the Team</h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                     <div className="rounded-lg border border-neutral-200 bg-neutral-50/60 p-3 text-sm font-medium text-neutral-900">
-                        MSW, Trauma-Informed Therapist
-                     </div>
-                     <div className="rounded-lg border border-neutral-200 bg-neutral-50/60 p-3 text-sm font-medium text-neutral-900">
-                        Certified Yoga Instructor
-                     </div>
-                     <div className="rounded-lg border border-neutral-200 bg-neutral-50/60 p-3 text-sm font-medium text-neutral-900">
-                        Peer Recovery Coach
-                     </div>
-                     <div className="rounded-lg border border-neutral-200 bg-neutral-50/60 p-3 text-sm font-medium text-neutral-900">
-                        Case Manager &amp; Advocate
-                     </div>
-                  </div>
-               </section>
-
-               <section className="pt-12">
-                  <h2 className="text-xl font-semibold tracking-tight text-neutral-900 mb-6">Our Offerings</h2>
-                  <div className="space-y-8">
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Working Professional Program</h3>
-                        <p className="text-sm text-neutral-500 mt-1">9–12 hours/week</p>
-                        <ul className="mt-3 list-disc pl-5 space-y-1 text-neutral-700">
-                           <li>Designed for working clients</li>
-                           <li>Includes therapy, yoga, mindfulness, and group support</li>
-                        </ul>
-                     </div>
-
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Intensive Outpatient Program</h3>
-                        <p className="text-sm text-neutral-500 mt-1">Graduated Schedule</p>
-                        <ul className="mt-3 list-disc pl-5 space-y-1 text-neutral-700">
-                           <li>Weeks 1–10: 12 hrs/week</li>
-                           <li>Weeks 11–15: 9 hrs/week</li>
-                           <li>Weeks 16–20: 6 hrs/week</li>
-                           <li>Ideal for transition from stabilization to growth</li>
-                        </ul>
-                     </div>
-
-                     <div>
-                        <h3 className="text-base font-semibold text-neutral-900">Long-term Healing Program</h3>
-                        <p className="text-sm text-neutral-500 mt-1">12 hrs/week</p>
-                        <ul className="mt-3 list-disc pl-5 space-y-1 text-neutral-700">
-                           <li>12 months duration</li>
-                           <li>Designed for long-term trauma healing and relapse prevention</li>
-                           <li>In-person format</li>
-                           <li>Complete nervous system reset in serene setting</li>
-                        </ul>
-                     </div>
-                  </div>
-               </section>
-
-               <section className="pt-12">
-                  <h2 className="text-xl font-semibold tracking-tight text-neutral-900 mb-4">Why Our Model Works</h2>
-                  <p className="leading-7 text-neutral-700 mb-6">
-                     Traditional treatments isolate symptoms and ignore integration. Body Spirit Mind treats the full
-                     nervous system and emotional root causes through sequenced healing.
-                  </p>
-
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-                     <div className="rounded-lg border border-neutral-200 bg-neutral-50 p-4 text-center">
-                        <div className="text-2xl font-bold text-rose-600">73%</div>
-                        <p className="mt-1 text-sm text-neutral-600">relapse within a year in siloed models (NIDA)</p>
-                     </div>
-                     <div className="rounded-lg border border-neutral-200 bg-neutral-50 p-4 text-center">
-                        <div className="text-2xl font-bold text-blue-600">45%</div>
-                        <p className="mt-1 text-sm text-neutral-600">reduction in ER visits with integrated models</p>
-                     </div>
-                     <div className="rounded-lg border border-neutral-200 bg-neutral-50 p-4 text-center">
-                        <div className="text-2xl font-bold text-blue-600">38%</div>
-                        <p className="mt-1 text-sm text-neutral-600">
-                           improvement in emotion regulation with Yoga + CBT
-                        </p>
-                     </div>
-                  </div>
-
-                  <p className="text-center text-base font-medium text-neutral-800">
-                     Movement (Yoga) → Stillness (Meditation) → Insight (Therapy) → Life Re-integration
-                  </p>
-               </section>
-
-               <section className="pt-12">
-                  <h2 className="text-xl font-semibold tracking-tight text-neutral-900 mb-4">Get In Touch</h2>
-                  <p className="text-neutral-700">
-                     Email:{" "}
-                     <a href="mailto:info@bodyspiritmind.com" className="text-blue-600 hover:underline">
-                        info@bodyspiritmind.com
-                     </a>
-                  </p>
-               </section>
+               <a href="/programs" className="rounded-lg border border-teal-800 px-5 py-3 font-semibold text-teal-900 hover:bg-teal-50">
+                  Ask about programs
+               </a>
             </div>
+         </header>
 
-            <footer className="mt-16 pt-8 border-t border-neutral-200 text-center text-sm text-neutral-600">
-               <p>© 2025 Body Spirit Mind. All rights reserved.</p>
-            </footer>
-         </main>
-      </div>
+         <figure className="mx-auto mt-10 max-w-md rounded-3xl border border-neutral-200 bg-white px-4 pb-4 pt-1 sm:mt-14">
+            <svg className="mx-auto block w-full max-w-[340px]" viewBox="0 0 360 253" role="img" aria-labelledby="bsm-diagram-title">
+               <title id="bsm-diagram-title">Three overlapping circles: Body, Spirit, and Mind</title>
+               <circle cx="180" cy="83" r="67" fill="#fed7aa" fillOpacity=".9" stroke="#a85728" strokeWidth="1.4" />
+               <circle cx="127" cy="152" r="67" fill="#a7e4d9" fillOpacity=".79" stroke="#22736a" strokeWidth="1.4" />
+               <circle cx="233" cy="152" r="67" fill="#dfcff8" fillOpacity=".8" stroke="#7355a2" strokeWidth="1.4" />
+               <text x="180" y="66" textAnchor="middle" fill="#693115" fontSize="25" fontWeight="650">Body</text>
+               <text x="110" y="166" textAnchor="middle" fill="#104c45" fontSize="25" fontWeight="650">Spirit</text>
+               <text x="253" y="166" textAnchor="middle" fill="#492d72" fontSize="25" fontWeight="650">Mind</text>
+               <path d="M180 225v14" stroke="#9f4851" strokeWidth="1.5" strokeLinecap="round" />
+            </svg>
+            <figcaption className="rounded-2xl border border-rose-200 bg-rose-100 px-3 py-4 text-center text-rose-950">
+               <span className="block text-xs font-semibold uppercase tracking-wider">The foundation</span>
+               <span className="mt-1 block text-lg font-semibold">Trusting Konnections</span>
+               <span className="mt-1 block text-sm font-medium">Safety · Trust · Connection</span>
+            </figcaption>
+         </figure>
+
+         <section className="mt-14 sm:mt-20" aria-labelledby="session-title">
+            <p className="text-sm font-semibold text-teal-800">Example: Safety &amp; Grounding</p>
+            <h2 id="session-title" className="mt-2 text-3xl font-semibold tracking-tight text-neutral-950">
+               What a session looks like
+            </h2>
+            <p className="mt-3 max-w-2xl leading-7 text-neutral-700">
+               Each step builds on the one before it. You can adapt the movement, stay seated, or observe.
+            </p>
+            <ol className="mt-6 grid gap-4 md:grid-cols-3">
+               {sessionSteps.map((step, i) => (
+                  <li key={step.name} className={"rounded-2xl border p-5 " + step.color}>
+                     <p className="text-sm font-semibold text-neutral-700">{i + 1}. {step.name}</p>
+                     <h3 className="mt-2 text-lg font-semibold text-neutral-950">{step.action}</h3>
+                     <p className="mt-2 leading-6 text-neutral-700">{step.example}</p>
+                  </li>
+               ))}
+            </ol>
+         </section>
+
+         <section className="mt-14 rounded-2xl border border-neutral-200 bg-neutral-50 p-6 sm:mt-20 sm:p-8">
+            <h2 className="text-2xl font-semibold tracking-tight text-neutral-950">Meet Pam Sripada</h2>
+            <p className="mt-3 max-w-2xl leading-7 text-neutral-700">
+               Pam founded Body • Spirit • Mind to bring yoga, meditation, and psychotherapy together in a deliberate
+               sequence, with room for each person to move at their own pace.
+            </p>
+            <a href="/founder" className="mt-4 inline-block font-semibold text-teal-800 underline underline-offset-4">About the founder</a>
+         </section>
+
+         <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-neutral-200 pt-6">
+            <a href="/professionals" className="font-semibold text-teal-800 underline underline-offset-4">For referring professionals</a>
+            <a href="/contact" className="font-semibold text-teal-800 underline underline-offset-4">Contact Body • Spirit • Mind</a>
+         </div>
+      </main>
    );
 }
