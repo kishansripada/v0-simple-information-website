@@ -7,7 +7,7 @@ import "./globals.css";
 export const metadata: Metadata = {
    title: "Body Spirit Mind - Integrated Healing Intervention",
    description:
-      "The first fully integrated healing intervention combining therapy, yoga, and mindfulness for sustainable transformation.",
+      "Body • Spirit • Mind is a trauma-informed approach that brings together mindful movement, meditation, and psychotherapy.",
    generator: "v0.app",
 };
 
