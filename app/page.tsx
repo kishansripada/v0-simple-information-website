@@ -192,22 +192,9 @@ export default function HomePage() {
                      </div>
                   </div>
 
-                  <p className="text-center text-base font-medium text-neutral-800 mb-8">
+                  <p className="text-center text-base font-medium text-neutral-800">
                      Movement (Yoga) → Stillness (Meditation) → Insight (Therapy) → Life Re-integration
                   </p>
-
-                  <div className="space-y-4">
-                     <figure className="rounded-lg border border-neutral-200 bg-neutral-50 p-4">
-                        <blockquote className="italic text-neutral-700">
-                           “This changed everything. For the first time, I felt all of me was healing.”
-                        </blockquote>
-                     </figure>
-                     <figure className="rounded-lg border border-neutral-200 bg-neutral-50 p-4">
-                        <blockquote className="italic text-neutral-700">
-                           “I wish this model existed 10 years ago. I’d have saved years of pain.”
-                        </blockquote>
-                     </figure>
-                  </div>
                </section>
 
                <section className="pt-12">

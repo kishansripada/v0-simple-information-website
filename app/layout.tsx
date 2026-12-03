@@ -62,7 +62,7 @@ html {
                         </li>
                         <li>
                            <a className="hover:underline" href="/testimonials-brochure">
-                              Testimonials / Brochure
+                              IOP Brochure
                            </a>
                         </li>
                         <li>
