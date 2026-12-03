@@ -2,13 +2,13 @@ import Image from "next/image";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 
-export default function TestimonialsBrochurePage() {
+export default function BrochurePage() {
    return (
       <div className="min-h-screen bg-white text-neutral-800 antialiased">
          <main className="mx-auto max-w-3xl px-6 py-16">
             <header className="mb-6">
                <h1 className="text-3xl md:text-4xl font-semibold tracking-tight text-neutral-900">
-                  Testimonials / Brochure
+                  IOP Brochure
                </h1>
                <p className="mt-2 text-neutral-600">Trusting Konnections — Intensive Outpatient Program (IOP)</p>
             </header>
@@ -29,22 +29,6 @@ export default function TestimonialsBrochurePage() {
                   height={120}
                   className="h-16 w-auto md:h-20"
                />
-            </div>
-
-            <div className="mb-10">
-               <Card className="bg-neutral-50 border-neutral-200 shadow-sm">
-                  <CardContent className="pt-6">
-                     <figure className="flex flex-col gap-4">
-                        <blockquote className="text-lg italic leading-relaxed text-neutral-800">
-                           &ldquo;I cannot recommend Pam enough. I’ve had major trauma and had tried several therapists
-                           in the span of 6 years. She helps with childhood trauma, relational trauma, addiction, grief,
-                           depression, anxiety, and so much more. In a short time, I was able to get to the root to
-                           heal, feel at ease, confident, myself, and going after what I love. She is incredible.&rdquo;
-                        </blockquote>
-                        <figcaption className="self-end text-base font-semibold text-neutral-900">— Amber O</figcaption>
-                     </figure>
-                  </CardContent>
-               </Card>
             </div>
 
             <section className="space-y-6">
@@ -161,26 +145,6 @@ export default function TestimonialsBrochurePage() {
                      </CardContent>
                   </Card>
                </div>
-            </section>
-
-            <Separator className="my-10" />
-
-            <section className="space-y-4">
-               <h2 className="text-xl font-semibold tracking-tight text-neutral-900">Participant Testimonial</h2>
-               <figure className="rounded-lg border border-neutral-200 bg-neutral-50 p-6">
-                  <blockquote className="italic text-neutral-800">
-                     “The IOP program was the essential next step after rehab.
-                     <br />
-                     <br />
-                     It helped me understand the deeper components of long-term sobriety—self-care, structure, trauma
-                     healing, inner child work, nervous system regulation, yoga, meditation, boundaries, attachment
-                     styles, and healthy support.
-                     <br />
-                     <br />
-                     It gave me the tools I needed to stay sober and connected.”
-                  </blockquote>
-                  <figcaption className="mt-3 text-sm text-neutral-600">— Rebecca F.</figcaption>
-               </figure>
             </section>
 
             <Separator className="my-10" />
