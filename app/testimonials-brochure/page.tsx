@@ -149,6 +149,32 @@ export default function BrochurePage() {
 
             <Separator className="my-10" />
 
+            <section aria-labelledby="strength-story-title" className="rounded-2xl border border-teal-200 bg-teal-50/60 p-5 sm:p-7">
+               <h2 id="strength-story-title" className="text-xl font-semibold tracking-tight text-neutral-950">
+                  Your Recovery Is a Strength Story
+               </h2>
+               <p className="mt-2 leading-6 text-neutral-700">
+                  The IOP makes room to understand what helped you get through hard times, practice new skills, and
+                  reconnect with what matters to you. These themes can overlap and come up more than once.
+               </p>
+               <ol className="mt-5 grid list-none gap-3 p-0 sm:grid-cols-3">
+                  <li className="rounded-xl border border-orange-200 bg-orange-50 p-4">
+                     <p className="font-semibold text-orange-950">Survival</p>
+                     <p className="mt-1 text-sm leading-6 text-neutral-700">Recognize what you endured and how you learned to get through it.</p>
+                  </li>
+                  <li className="rounded-xl border border-teal-200 bg-white p-4">
+                     <p className="font-semibold text-teal-950">Rebuilding</p>
+                     <p className="mt-1 text-sm leading-6 text-neutral-700">Practice grounding, notice patterns, and build reliable support.</p>
+                  </li>
+                  <li className="rounded-xl border border-violet-200 bg-violet-50 p-4">
+                     <p className="font-semibold text-violet-950">Growth</p>
+                     <p className="mt-1 text-sm leading-6 text-neutral-700">Reconnect with your values, relationships, and interests as you decide what comes next.</p>
+                  </li>
+               </ol>
+            </section>
+
+            <Separator className="my-10" />
+
             <section className="space-y-4">
                <h2 className="text-xl font-semibold tracking-tight text-neutral-900">
                   Pilot Program Outcomes (Nov 2025)
