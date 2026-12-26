@@ -3,6 +3,18 @@ export default function ResourcesPage() {
       <div className="mx-auto max-w-3xl px-6 py-16 text-neutral-800">
          <h1 className="text-3xl md:text-4xl font-semibold tracking-tight text-neutral-900 mb-8">Resources</h1>
 
+         <section className="mb-10 rounded-2xl border border-teal-200 bg-teal-50 p-5 sm:p-6" aria-labelledby="book-preview-heading">
+            <p className="text-xs font-semibold uppercase tracking-widest text-teal-800">Book preview</p>
+            <div className="mt-4 flex flex-col gap-5 sm:flex-row sm:items-start">
+               <img src="/bsm-book-front-cover.jpg" alt="The Body Spirit Mind Approach book cover by Pam Sripada" width="120" height="180" className="h-auto w-32 shrink-0 rounded-sm shadow-sm" />
+               <div>
+                  <h2 id="book-preview-heading" className="text-xl font-semibold text-neutral-950">From Survival to Transformation: Why I Wrote The Body Spirit Mind Approach</h2>
+                  <p className="mt-2 leading-7 text-neutral-700">A note from founder Pam Sripada about the philosophy behind her upcoming paperback and the small steps that can help us reconnect with ourselves.</p>
+                  <a href="/resources/from-survival-to-transformation" className="mt-4 inline-block font-semibold text-teal-800 underline underline-offset-4">Read the article</a>
+               </div>
+            </div>
+         </section>
+
          <section className="mb-10">
             <h2 className="text-xl font-semibold text-neutral-900 mb-3">The Body Keeps the Score — Key Points</h2>
             <ol className="list-decimal pl-6 space-y-3 text-neutral-700">
