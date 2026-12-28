@@ -2,19 +2,53 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 const title = "From Survival to Transformation: Why I Wrote The Body Spirit Mind Approach";
+const searchTitle = "From Survival to Transformation | Body Spirit Mind Book";
 const description =
-   "Pam Sripada introduces the Body Spirit Mind Approach and reflects on reconnecting with ourselves, identity reconstruction, and small, achievable and sustainable goals.";
+   "Pam Sripada introduces The Body Spirit Mind Approach, a book about trauma, nervous system regulation, self-compassion, identity and meaningful personal growth.";
+const url = "https://www.bodyspiritmind.com/resources/from-survival-to-transformation";
+const socialImage = "https://www.bodyspiritmind.com/bsm-book-social-preview.jpg";
+const coverImage = "https://www.bodyspiritmind.com/bsm-book-front-cover.jpg";
 
 export const metadata: Metadata = {
-   title: title + " | Body Spirit Mind",
+   title: searchTitle,
    description,
-   alternates: { canonical: "https://www.bodyspiritmind.com/resources/from-survival-to-transformation" },
+   authors: [{ name: "Pam Sripada", url: "https://www.bodyspiritmind.com/founder" }],
+   alternates: { canonical: url },
    openGraph: {
-      title,
+      title: searchTitle,
       description,
       type: "article",
-      url: "https://www.bodyspiritmind.com/resources/from-survival-to-transformation",
-      images: [{ url: "https://www.bodyspiritmind.com/bsm-book-front-cover.jpg", alt: "The Body Spirit Mind Approach book cover" }],
+      url,
+      siteName: "Body Spirit Mind",
+      publishedTime: "2026-12-26",
+      authors: ["https://www.bodyspiritmind.com/founder"],
+      images: [{ url: socialImage, width: 1200, height: 630, alt: "From Survival to Transformation: book preview by Pam Sripada, with the original Body Spirit Mind cover" }],
+   },
+   twitter: {
+      card: "summary_large_image",
+      title: searchTitle,
+      description,
+      images: [socialImage],
+   },
+};
+
+const articleSchema = {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   headline: title,
+   description,
+   mainEntityOfPage: { "@type": "WebPage", "@id": url },
+   url,
+   image: [socialImage, coverImage],
+   datePublished: "2026-12-26",
+   author: { "@type": "Person", name: "Pam Sripada", url: "https://www.bodyspiritmind.com/founder" },
+   publisher: { "@type": "Organization", name: "Body Spirit Mind", url: "https://www.bodyspiritmind.com/" },
+   inLanguage: "en",
+   about: {
+      "@type": "Book",
+      name: "The Body Spirit Mind Approach: From Survival to Transformation",
+      author: { "@type": "Person", name: "Pam Sripada" },
+      image: coverImage,
    },
 };
 
@@ -22,6 +56,7 @@ export default function BookIntroductionPage() {
    return (
       <main className="mx-auto max-w-3xl px-6 pb-16 pt-8 text-neutral-800 sm:pt-14">
          <a href="/resources" className="inline-block text-sm font-semibold text-teal-800 underline underline-offset-4">← Resources</a>
+         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c") }} />
          <article className="mt-8">
             <header>
                <p className="text-xs font-semibold uppercase tracking-widest text-teal-800">A note from the founder · Book preview</p>

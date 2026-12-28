@@ -37,6 +37,7 @@ export default function FounderPage() {
                </figcaption>
             </figure>
             <p>Today, Body • Spirit • Mind informs how I work with people in individual therapy, groups, meditation, and our integrative intensive outpatient program (IOP). We explore how the nervous system responds to stress, how early relationships shape us, and how to work with emotions and set boundaries. My own experience gave me a starting point. Each person’s path will be their own, and my purpose is to help them feel safe enough to find it.</p>
+            <p className="pt-4"><a href="/resources/from-survival-to-transformation" className="font-semibold text-teal-800 underline underline-offset-4">Read why I wrote The Body Spirit Mind Approach</a>.</p>
          </article>
       </main>
    );
